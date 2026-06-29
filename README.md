@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CSS-3: Laundry Wallah — Inline-Block & Viewport Units
 
 ## Description
@@ -48,3 +49,6 @@ The page demonstrates:
 
 ## Author
 Ninni
+=======
+# CSS-3
+>>>>>>> 0d9ef3298c6c72bcc5bf4d5c07133767869b285a

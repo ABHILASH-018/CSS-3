@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* ============================================
    CSS-3: Laundry Wallah — Inline-Block Layout
    Uses: display:inline-block, viewport units (vw/vh)
@@ -168,4 +169,128 @@ html, body {
     font-size: 1.4vh;
     color: #707090;
     letter-spacing: 1px;
+=======
+* {
+    text-decoration: none;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    height: 90vh;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas: 
+        "header"
+        "nav"
+        "main"
+        "footer";
+    border: 12px solid white;
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.h1 {
+    grid-area: header;
+    background-color: black;
+    text-align: center;
+    padding: 15px 0;
+}
+
+.h1 h1 {
+    color: aqua;
+    font-size: 24px;
+}
+
+.n1 {
+    grid-area: nav;
+    background-color: #333;
+}
+
+.nav ul {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    padding: 10px 0;
+}
+
+.nav a {
+    color: white;
+    font-weight: bold;
+}
+
+.nav a:hover {
+    color: aqua;
+}
+
+.p1 {
+    grid-area: main;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.p1 section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    text-align: center;
+}
+
+.a1 p {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+.a2 p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+}
+
+.img img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    max-height: 200px;
+}
+
+.b1 button {
+    background-color: blueviolet;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.b1 button:hover {
+    background-color: #5c18a6;
+}
+
+.f1 {
+    grid-area: footer;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 12px;
+>>>>>>> 0d9ef3298c6c72bcc5bf4d5c07133767869b285a
 }
