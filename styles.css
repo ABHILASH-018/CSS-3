@@ -1,11 +1,4 @@
-<<<<<<< HEAD
-/* ============================================
-   CSS-3: Laundry Wallah — Inline-Block Layout
-   Uses: display:inline-block, viewport units (vw/vh)
-   No flexbox or grid used.
-   ============================================ */
-
-/* --- Reset & Base --- */
+/* Reset browser defaults to start clean */
 * {
     margin: 0;
     padding: 0;
@@ -14,283 +7,167 @@
     font-family: 'Poppins', sans-serif;
 }
 
+/* Page container styling - ensure no viewport scrollbars */
 html, body {
-    width: 100vw;
+    width: 100%;
     height: 100vh;
     overflow: hidden;
-    background-color: #0f0f1a;
-    color: #e0e0e0;
-}
-
-/* --- Navbar --- */
-.navbar {
-    width: 100vw;
-    height: 8vh;
-    background-color: #1a1a2e;
-    border-bottom: 2px solid #2a2a4a;
-    white-space: nowrap;
-    /* Vertically center inline-block children using line-height */
-    line-height: 8vh;
-}
-
-.nav-logo {
-    display: inline-block;
-    vertical-align: middle;
-    padding-left: 3vw;
-    font-size: 2.4vh;
-    font-weight: 700;
-    color: #00e5ff;
-    letter-spacing: 2px;
-}
-
-.nav-links {
-    display: inline-block;
-    vertical-align: middle;
-    list-style: none;
-    padding-left: 5vw;
-}
-
-.nav-links li {
-    display: inline-block;
-    margin-right: 3vw;
-}
-
-.nav-links li a {
-    color: #c0c0d0;
-    font-size: 1.6vh;
-    font-weight: 600;
-    letter-spacing: 1px;
-    transition: color 0.3s;
-}
-
-.nav-links li a:hover {
-    color: #00e5ff;
-}
-
-.nav-user {
-    display: inline-block;
-    vertical-align: middle;
-    /* Push to the right side */
-    float: right;
-    padding-right: 3vw;
-    font-size: 1.8vh;
-    font-weight: 600;
-    color: #b388ff;
-    letter-spacing: 1px;
-}
-
-/* --- Hero Section (two-column inline-block layout) --- */
-.hero {
-    width: 100vw;
-    height: 84vh;
-    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
-    /* Remove whitespace between inline-block children */
-    font-size: 0;
-    white-space: nowrap;
-}
-
-.hero-left {
-    display: inline-block;
-    vertical-align: top;
-    width: 50vw;
-    height: 84vh;
-    /* Restore font-size inside the column */
-    font-size: 16px;
-    white-space: normal;
-    padding: 10vh 4vw 4vh 6vw;
-}
-
-.hero-left h1 {
-    font-size: 4vh;
-    font-weight: 700;
-    color: #ffffff;
-    line-height: 1.3;
-    margin-bottom: 3vh;
-    letter-spacing: 1px;
-}
-
-.hero-left p {
-    font-size: 1.8vh;
-    color: #a0a0c0;
-    line-height: 1.8;
-    margin-bottom: 5vh;
-}
-
-.btn-book {
-    background: linear-gradient(135deg, #7c4dff, #536dfe);
-    color: #ffffff;
-    border: none;
-    padding: 1.5vh 4vw;
-    font-size: 1.8vh;
-    font-weight: 700;
-    letter-spacing: 2px;
-    border-radius: 6px;
-    cursor: pointer;
-    transition: transform 0.3s, box-shadow 0.3s;
-    box-shadow: 0 4px 15px rgba(124, 77, 255, 0.4);
-}
-
-.btn-book:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 25px rgba(124, 77, 255, 0.6);
-}
-
-.hero-right {
-    display: inline-block;
-    vertical-align: top;
-    width: 50vw;
-    height: 84vh;
-    /* Restore font-size */
-    font-size: 16px;
-    white-space: normal;
-    text-align: center;
-    padding: 8vh 4vw;
-}
-
-.hero-right img {
-    width: 40vw;
-    max-height: 65vh;
-    object-fit: cover;
-    border-radius: 12px;
-    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
-}
-
-/* --- Footer --- */
-.footer {
-    width: 100vw;
-    height: 8vh;
-    background-color: #1a1a2e;
-    border-top: 2px solid #2a2a4a;
-    text-align: center;
-    line-height: 8vh;
-}
-
-.footer p {
-    font-size: 1.4vh;
-    color: #707090;
-    letter-spacing: 1px;
-=======
-* {
-    text-decoration: none;
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-    font-family: 'Poppins', sans-serif;
-}
-
-body {
     background-color: #f4f4f9;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
 }
 
+/* Centered main container using viewport units instead of flex/grid */
 .container {
-    width: 100%;
-    max-width: 600px;
+    width: 90vw;
     height: 90vh;
-    display: grid;
-    grid-template-columns: 1fr;
-    grid-template-rows: auto auto 1fr auto;
-    grid-template-areas: 
-        "header"
-        "nav"
-        "main"
-        "footer";
-    border: 12px solid white;
+    margin: 5vh auto;
     background-color: white;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    border: 8px solid white;
+    border-radius: 12px;
+    overflow: hidden;
 }
 
+/* Header section with Logo */
 .h1 {
-    grid-area: header;
-    background-color: black;
+    height: 12%;
+    background-color: #111;
     text-align: center;
-    padding: 15px 0;
 }
 
 .h1 h1 {
     color: aqua;
-    font-size: 24px;
+    font-size: 4vh;
+    line-height: 10.8vh; /* Vertically centers the logo within the 12% height */
+    font-weight: 600;
+    letter-spacing: 2px;
 }
 
+/* Navbar container */
 .n1 {
-    grid-area: nav;
-    background-color: #333;
+    height: 8%;
+    background-color: #222;
 }
 
-.nav ul {
-    display: flex;
-    justify-content: space-around;
+.nav {
+    padding: 0 3vw;
+    line-height: 7.2vh; /* Vertically centers menu items in the 8% height */
+}
+
+/* Navbar links - using inline-block layout instead of flexbox */
+.nav-links {
+    display: inline-block;
     list-style: none;
-    padding: 10px 0;
 }
 
-.nav a {
+.nav-links li {
+    display: inline-block;
+    margin-right: 2.5vw;
+}
+
+.nav-links a {
     color: white;
-    font-weight: bold;
+    font-weight: 600;
+    font-size: 1.8vh;
+    transition: color 0.2s ease-in-out;
 }
 
-.nav a:hover {
+.nav-links a:hover {
     color: aqua;
 }
 
+/* Username aligned to the right side of the navbar */
+.username {
+    display: inline-block;
+    float: right;
+    color: #a78bfa;
+    font-weight: 600;
+    font-size: 1.8vh;
+}
+
+/* Hero content area containing both columns */
 .p1 {
-    grid-area: main;
-    padding: 20px;
-    overflow-y: auto;
+    height: 68%;
+    padding: 4vh 4vw;
+    background-color: #fafafc;
+    /* font-size: 0 removes the HTML whitespace gap between inline-block divs */
+    font-size: 0;
+    white-space: nowrap;
 }
 
-.p1 section {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-    align-items: center;
-    text-align: center;
+/* Left Hero Column: Text and Button */
+.hero-left {
+    display: inline-block;
+    width: 50%;
+    height: 100%;
+    vertical-align: middle;
+    white-space: normal;
+    font-size: 16px; /* Reset font size for readability */
+    padding-right: 4vw;
 }
 
-.a1 p {
-    font-size: 20px;
-    font-weight: bold;
-    color: #333;
+.hero-left h2 {
+    font-size: 3.5vh;
+    font-weight: 700;
+    color: #222;
+    line-height: 1.3;
+    margin-bottom: 2vh;
 }
 
-.a2 p {
-    font-size: 14px;
+.hero-left p {
+    font-size: 1.8vh;
     color: #666;
-    line-height: 1.5;
+    line-height: 1.6;
+    margin-bottom: 4vh;
 }
 
-.img img {
-    max-width: 100%;
-    height: auto;
-    border-radius: 8px;
-    max-height: 200px;
-}
-
+/* Book Now Button */
 .b1 button {
     background-color: blueviolet;
     color: white;
     border: none;
-    padding: 10px 20px;
-    font-size: 16px;
-    font-weight: bold;
-    border-radius: 5px;
+    padding: 1.5vh 3vw;
+    font-size: 1.8vh;
+    font-weight: 600;
+    border-radius: 6px;
     cursor: pointer;
-    transition: background 0.3s;
+    box-shadow: 0 4px 12px rgba(138, 43, 226, 0.2);
+    transition: all 0.2s ease-in-out;
 }
 
 .b1 button:hover {
     background-color: #5c18a6;
+    box-shadow: 0 6px 16px rgba(138, 43, 226, 0.3);
+    transform: translateY(-1px);
 }
 
-.f1 {
-    grid-area: footer;
-    background-color: black;
-    color: white;
+/* Right Hero Column: Image Container */
+.hero-right {
+    display: inline-block;
+    width: 50%;
+    height: 100%;
+    vertical-align: middle;
     text-align: center;
-    padding: 15px 0;
-    font-size: 12px;
->>>>>>> 0d9ef3298c6c72bcc5bf4d5c07133767869b285a
+    font-size: 16px; /* Reset font size */
+}
+
+.hero-right img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Footer Section */
+.f1 {
+    height: 12%;
+    background-color: #111;
+    text-align: center;
+}
+
+.f1 p {
+    color: #888;
+    font-size: 1.6vh;
+    line-height: 10.8vh; /* Vertically centers footer text in the 12% height */
 }
